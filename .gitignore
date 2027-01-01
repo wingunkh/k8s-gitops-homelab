@@ -1,0 +1,7 @@
+kubeconfig*
+k3s.yaml
+*.key
+*.pem
+.env
+*secret*.yaml
+!*sealed*.yaml
